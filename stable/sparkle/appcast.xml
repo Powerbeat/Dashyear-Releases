@@ -5,5 +5,31 @@
     <link>https://raw.githubusercontent.com/Powerbeat/Dashyear-Releases/main/stable/sparkle/appcast.xml</link>
     <description>Dashyear updates for macOS</description>
     <language>en</language>
+    <item>
+      <title>Dashyear 1.4.0</title>
+      <pubDate>Sat, 19 Dec 2026 00:14:11 GMT</pubDate>
+      <sparkle:version>1.4.0</sparkle:version>
+      <sparkle:shortVersionString>1.4.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <link>https://github.com/Powerbeat/Dashyear-Releases/releases/tag/1.4.0</link>
+      <description sparkle:format="plain-text"><![CDATA[- Dashyear now checks daily for updates and downloads them in the background.
+- See what changed and choose when to restart from the new Update button.
+- Control automatic checks and downloads in Settings > Updates.
+
+## Upgrading from 1.3.0 or earlier
+
+Earlier versions have no built-in updater. Install 1.4.0 once using the DMG, Homebrew or your Linux package. Dashyear will handle future updates.
+
+**Mac:** Dashyear now requires macOS 14 Sonoma or later. If you use macOS 13, stay on [Dashyear 1.3.0](https://github.com/Powerbeat/Dashyear-Releases/releases/tag/1.3.0). On supported Macs, drag Dashyear from the universal DMG into Applications, or run `brew upgrade --cask powerbeat/powerbeat/dashyear`.
+
+**Linux:** Choose the AppImage, deb or rpm for x86_64. AppImage updates can install on quit if the file is in a writable folder. For deb and rpm updates, choose **Restart Now** and enter your password when prompted.
+
+## How updates work
+
+Dashyear verifies each update’s signature before installing it. Direct downloads and Homebrew installs on Mac use Sparkle. Linux installs use the Tauri updater. The Mac App Store build directs you to the store instead.
+
+Update checks use GitHub, with zaai.com as a fallback, or Apple for the Mac App Store build. They send no recordings or library data. [Privacy details](https://zaai.com/dashyear/privacy/)]]></description>
+      <enclosure url="https://github.com/Powerbeat/Dashyear-Releases/releases/download/1.4.0/Dashyear_1.4.0_universal.dmg" length="16188257" type="application/octet-stream" sparkle:edSignature="1Ui9YvY/46comAgqYHUSIsUR8bcaaMoEZXokL37bRjv3zJ+X3KvXqsCb1ZlleTbookLZjNO1Eke5ndNZzKGBDA=="/>
+    </item>
   </channel>
 </rss>
