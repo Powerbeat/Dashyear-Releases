@@ -1,4 +1,27 @@
 {
-  "version": "0.0.0",
-  "platforms": {}
+  "version": "1.4.0",
+  "notes": "- Dashyear now checks daily for updates and downloads them in the background.\n- See what changed and choose when to restart from the new Update button.\n- Control automatic checks and downloads in Settings > Updates.\n\n## Upgrading from 1.3.0 or earlier\n\nEarlier versions have no built-in updater. Install 1.4.0 once using the DMG, Homebrew or your Linux package. Dashyear will handle future updates.\n\n**Mac:** Dashyear now requires macOS 14 Sonoma or later. If you use macOS 13, stay on [Dashyear 1.3.0](https://github.com/Powerbeat/Dashyear-Releases/releases/tag/1.3.0). On supported Macs, drag Dashyear from the universal DMG into Applications, or run `brew upgrade --cask powerbeat/powerbeat/dashyear`.\n\n**Linux:** Choose the AppImage, deb or rpm for x86_64. AppImage updates can install on quit if the file is in a writable folder. For deb and rpm updates, choose **Restart Now** and enter your password when prompted.\n\n## How updates work\n\nDashyear verifies each update’s signature before installing it. Direct downloads and Homebrew installs on Mac use Sparkle. Linux installs use the Tauri updater. The Mac App Store build directs you to the store instead.\n\nUpdate checks use GitHub, with zaai.com as a fallback, or Apple for the Mac App Store build. They send no recordings or library data. [Privacy details](https://zaai.com/dashyear/privacy/)",
+  "pub_date": "2026-12-19T00:14:50Z",
+  "platforms": {
+    "linux-x86_64-appimage": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSeWlnWUovdG5nVWNkMm9ZMlkzUW16Y0JxM1BrcEVaTlRkeVp1OXQ0OHpPQkR4MVk1amh1bHAxbUFTcEMyUG9KaENUQ0RMQ2FuVjltUWxuRHRvSmpmNTZYM1l2RWRic3c4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjM4ODY0CWZpbGU6RGFzaHllYXJfMS40LjBfYW1kNjQuQXBwSW1hZ2UJdmVyc2lvbjoxLjQuMApWaCtPZERraTEyWFl1a1A3MCtmN1VZNVpDRGtjeGNhaE5ESXVQdWd4dkdqdEszZFBUTGN6WHplRzNuNmhNRERJQzVJY2t1c29KMVlUNWZzejlvMitBdz09Cg==",
+      "url": "https://github.com/Powerbeat/Dashyear-Releases/releases/download/1.4.0/Dashyear_1.4.0_amd64.AppImage",
+      "size": 85654008
+    },
+    "linux-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSeWlnWUovdG5nVWNkMm9ZMlkzUW16Y0JxM1BrcEVaTlRkeVp1OXQ0OHpPQkR4MVk1amh1bHAxbUFTcEMyUG9KaENUQ0RMQ2FuVjltUWxuRHRvSmpmNTZYM1l2RWRic3c4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjM4ODY0CWZpbGU6RGFzaHllYXJfMS40LjBfYW1kNjQuQXBwSW1hZ2UJdmVyc2lvbjoxLjQuMApWaCtPZERraTEyWFl1a1A3MCtmN1VZNVpDRGtjeGNhaE5ESXVQdWd4dkdqdEszZFBUTGN6WHplRzNuNmhNRERJQzVJY2t1c29KMVlUNWZzejlvMitBdz09Cg==",
+      "url": "https://github.com/Powerbeat/Dashyear-Releases/releases/download/1.4.0/Dashyear_1.4.0_amd64.AppImage",
+      "size": 85654008
+    },
+    "linux-x86_64-deb": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSeWlnWUovdG5nVVhCOXVDemRMYWZRVThTaFdIKzRubTJMQWVkbFI5S0RBcXRabkZxb1pLb1NXQzFPQW8vQWxrY0wxWnBwTDZvNVdWUG16enU2RXBxaVpnVncrajVVZVFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjM4ODY0CWZpbGU6RGFzaHllYXJfMS40LjBfYW1kNjQuZGViCXZlcnNpb246MS40LjAKYzdFR2xKY2ZiSUI3STZTdy9Kb21uVDlrMGlhdXkyOXdpK2Rpb0tkT2dUdGhHRU9MYjMyWm5LUmg3OTJNUlFHSmcyUW9WZlRHTkMrRVJhMmVSU0RRQXc9PQo=",
+      "url": "https://github.com/Powerbeat/Dashyear-Releases/releases/download/1.4.0/Dashyear_1.4.0_amd64.deb",
+      "size": 7463198
+    },
+    "linux-x86_64-rpm": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSeWlnWUovdG5nVVJnR2o2bVVVRy9Ua2J0VnIzR1ZhZHdkK0NOaGVJTTRWcDVwUmZoRnlHZk1NNG5aMGxxVGFKYjd2cXYwNmtDUklNdHFhQXdiVUsrZlNDZWFxWWlIOFE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjM4ODY0CWZpbGU6RGFzaHllYXItMS40LjAtMS54ODZfNjQucnBtCXZlcnNpb246MS40LjAKZ0loTlo5Ym1Ib2UrVTd2aDQ5c2lEc2RHbWxKSG93VXBlZlIzblk3UU5JTitFbUcvdU5oMEZBc2kxTU1uaGlNRHd4ZkRJWjVRM3BwdThVQ25aL1hpRGc9PQo=",
+      "url": "https://github.com/Powerbeat/Dashyear-Releases/releases/download/1.4.0/Dashyear-1.4.0-1.x86_64.rpm",
+      "size": 7469287
+    }
+  }
 }
