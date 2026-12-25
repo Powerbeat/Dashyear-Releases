@@ -1,29 +1,30 @@
 # Dashyear
 
-Review Tesla Dashcam and Sentry Mode footage on a map, locally on your Mac or Linux PC. Footage never leaves the machine: no account, no telemetry, no uploads. Only map tiles use the network.
+Review Tesla Dashcam and Sentry Mode recordings on a map on your Mac or Linux PC. Your footage stays on your computer. The app uses the network for online maps and update checks.
 
-This repository hosts the installers. Download them from [Releases](https://github.com/Powerbeat/Dashyear-Releases/releases/latest).
+[Download the latest release](https://github.com/Dashyear/Dashyear-Releases/releases/latest)
 
-## Install
+## macOS 14 or later
 
-**macOS 13.3+ with [Homebrew](https://brew.sh)** (recommended):
+Install with Homebrew on Apple silicon or Intel.
 
-```bash
-brew install --cask powerbeat/powerbeat/dashyear
+```sh
+brew trust --cask dashyear/dashyear/dashyear
+brew install --cask dashyear/dashyear/dashyear
 ```
 
 Update with `brew upgrade --cask dashyear`.
 
-**macOS, direct download:** `Dashyear_<version>_universal.dmg` (Apple silicon and Intel).
+If you installed from Powerbeat, run `brew update`. Homebrew may list Dashyear under `Deleted Installed Casks` because the cask moved. Your app stays installed. If you see a trust warning, follow the [tap migration instructions](https://github.com/Dashyear/homebrew-dashyear#moving-from-powerbeat).
 
-**Linux (WebKitGTK 4.1):** `.deb`, `.rpm` or `.AppImage`.
+You can also download the universal DMG and drag Dashyear into Applications. Since 1.1.0, Dashyear has been signed with a Developer ID and notarized by Apple. The last version for macOS Ventura (13.3 or later) is [1.3.0](https://github.com/Dashyear/Dashyear-Releases/releases/tag/1.3.0).
 
-Windows is not supported for now.
+Starting with 1.5.0, Dashyear uses fresh settings on macOS. Choose your TeslaCam folder again. Your previous settings and recordings stay in place.
 
-## First launch on macOS
+## Linux
 
-Version 1.0.0 is not yet notarized by Apple; notarization comes in 1.1.0. Homebrew installs open normally. If you installed from the DMG, macOS blocks the first launch: open **System Settings > Privacy & Security**, scroll to Security and click **Open Anyway** for Dashyear. You only need to do this once.
+Choose the deb, rpm or AppImage package for your system. Dashyear requires WebKitGTK 4.1.
 
 ## Feedback
 
-Report problems and ideas in [Issues](https://github.com/Powerbeat/Dashyear-Releases/issues).
+[Report an issue or suggest an improvement](https://github.com/Dashyear/Dashyear-Releases/issues).
