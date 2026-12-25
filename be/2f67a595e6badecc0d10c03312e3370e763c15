@@ -1,0 +1,19 @@
+README.md
+  s_d334f5c210f6a0::t_6c79142670445e 3,5,7,9,11-13,18,20,22,24,26,30
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "be2f67a595e6badecc0d10c03312e3370e763c15",
+  "prompts": {},
+  "sessions": {
+    "s_d334f5c210f6a0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29e24-115f-7341-be83-2be78673f501",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Manuel <m@manuelgruber.com>"
+    }
+  }
+}
